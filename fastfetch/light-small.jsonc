@@ -1,0 +1,153 @@
+{
+ "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+ "logo": {
+  "type": "none"
+ },
+ "display": {
+  "separator": "",
+  "color": {
+   "output": "#1d1a16"
+  },
+  "percent": {
+   "type": [
+    "num",
+    "bar"
+   ],
+   "color": {
+    "green": "#205933",
+    "yellow": "#7a4c0e",
+    "red": "#b92c0c"
+   }
+  },
+  "bar": {
+   "width": 10,
+   "char": {
+    "elapsed": "━",
+    "total": "━"
+   },
+   "border": {
+    "left": "",
+    "right": ""
+   },
+   "color": {
+    "elapsed": "#205933",
+    "total": "#cdb78e"
+   }
+  }
+ },
+ "modules": [
+  {
+   "type": "title",
+   "format": "\u001b[1G\u001b[1m{##000000}{user-name}{##6b5f4b}@{##000000}{host-name}{#}"
+  },
+  {
+   "type": "os",
+   "key": "\u001b[1G\u001b[1m{##205933}OS\u001b[22m\u001b[16G{##6b5f4b}➜  "
+  },
+  {
+   "type": "kernel",
+   "key": "\u001b[1G\u001b[22m{##205933} ├ 󰒓 Kernel\u001b[16G{##6b5f4b}➜  "
+  },
+  {
+   "type": "packages",
+   "key": "\u001b[1G\u001b[22m{##205933} ├ 󰏖 Packages\u001b[16G{##6b5f4b}➜  "
+  },
+  {
+   "type": "shell",
+   "key": "\u001b[1G\u001b[22m{##205933} ├ 󰞷 Shell\u001b[16G{##6b5f4b}➜  "
+  },
+  {
+   "type": "terminal",
+   "key": "\u001b[1G\u001b[22m{##205933} ├ 󰆍 Terminal\u001b[16G{##6b5f4b}➜  ",
+   "format": "{pretty-name} {version}"
+  },
+  {
+   "type": "uptime",
+   "key": "\u001b[1G\u001b[22m{##205933} └ 󰔛 Uptime\u001b[16G{##6b5f4b}➜  ",
+   "format": "{formatted}"
+  },
+  "break",
+  {
+   "type": "de",
+   "key": "\u001b[1G\u001b[1m{##b92c0c}Desktop\u001b[22m\u001b[16G{##6b5f4b}➜  "
+  },
+  {
+   "type": "wm",
+   "key": "\u001b[1G\u001b[22m{##b92c0c} ├ 󰖲 WM\u001b[16G{##6b5f4b}➜  ",
+   "format": "{pretty-name} ({protocol-name})"
+  },
+  {
+   "type": "wmtheme",
+   "key": "\u001b[1G\u001b[22m{##b92c0c} ├ 󰉼 WM Theme\u001b[16G{##6b5f4b}➜  "
+  },
+  {
+   "type": "theme",
+   "key": "\u001b[1G\u001b[22m{##b92c0c} ├ 󰏘 Theme\u001b[16G{##6b5f4b}➜  "
+  },
+  {
+   "type": "icons",
+   "key": "\u001b[1G\u001b[22m{##b92c0c} ├ 󰀻 Icons\u001b[16G{##6b5f4b}➜  "
+  },
+  {
+   "type": "font",
+   "key": "\u001b[1G\u001b[22m{##b92c0c} ├ 󰛖 Font\u001b[16G{##6b5f4b}➜  "
+  },
+  {
+   "type": "cursor",
+   "key": "\u001b[1G\u001b[22m{##b92c0c} └ 󰆿 Cursor\u001b[16G{##6b5f4b}➜  ",
+   "format": "{theme} ({size}px)"
+  },
+  "break",
+  {
+   "type": "host",
+   "key": "\u001b[1G\u001b[1m{##7a4c0e}Host\u001b[22m\u001b[16G{##6b5f4b}➜  "
+  },
+  {
+   "type": "cpu",
+   "key": "\u001b[1G\u001b[22m{##7a4c0e} ├ 󰻠 CPU\u001b[16G{##6b5f4b}➜  "
+  },
+  {
+   "type": "gpu",
+   "key": "\u001b[1G\u001b[22m{##7a4c0e} ├ 󰢮 GPU\u001b[16G{##6b5f4b}➜  "
+  },
+  {
+   "type": "memory",
+   "key": "\u001b[1G\u001b[22m{##7a4c0e} ├ 󰍛 Memory\u001b[16G{##6b5f4b}➜  ",
+   "format": "{used} / {total} {##6b5f4b}{percentage}"
+  },
+  {
+   "type": "swap",
+   "key": "\u001b[1G\u001b[22m{##7a4c0e} ├ 󰓡 Swap\u001b[16G{##6b5f4b}➜  ",
+   "format": "{used} / {total} {##6b5f4b}{percentage}"
+  },
+  {
+   "type": "disk",
+   "key": "\u001b[1G\u001b[22m{##7a4c0e} ├ 󰋊 Disk\u001b[16G{##6b5f4b}➜  ",
+   "format": "{size-used} / {size-total} {##6b5f4b}{size-percentage} {filesystem} {##1d1a16}{mountpoint}"
+  },
+  {
+   "type": "display",
+   "key": "\u001b[1G\u001b[22m{##7a4c0e} ├ 󰍹 Display\u001b[16G{##6b5f4b}➜  ",
+   "format": "{width}x{height} in {inch}\", {refresh-rate} Hz [{type}] {name}"
+  },
+  {
+   "type": "battery",
+   "key": "\u001b[1G\u001b[22m{##7a4c0e} ├ 󰁹 Battery\u001b[16G{##6b5f4b}➜  ",
+   "format": "{capacity} [{status}] {model-name}"
+  },
+  {
+   "type": "localip",
+   "key": "\u001b[1G\u001b[22m{##7a4c0e} ├ 󰩟 Local IP\u001b[16G{##6b5f4b}➜  ",
+   "format": "{ipv4} ({ifname})"
+  },
+  {
+   "type": "locale",
+   "key": "\u001b[1G\u001b[22m{##7a4c0e} └ 󰗊 Locale\u001b[16G{##6b5f4b}➜  "
+  },
+  "break",
+  {
+   "type": "custom",
+   "format": "\u001b[1G{#30}● {#31}● {#32}● {#33}● {#34}● {#35}● {#36}● {#37}● {#90}● {#91}● {#92}● {#93}● {#94}● {#95}● {#96}● {#97}●{#}"
+  }
+ ]
+}
